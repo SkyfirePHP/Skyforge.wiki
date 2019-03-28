@@ -1,1 +1,1 @@
-* [ALTER TABLE](https://github.com/SkyfirePHP/VueSQL/wiki/_new)
+* [ALTER TABLE](https://github.com/SkyfirePHP/VueSQL/wiki/ALTER-TABLE)
