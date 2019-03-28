@@ -7,7 +7,7 @@ ALTER TABLE database.table_name
 ```
 
 ```php
-$x->alter_tabble('database.table_name')
+$x->alter_table('database.table_name')
   ->add_index('sid')
   ->add_index('eid')
   ->add_index('user_id')
